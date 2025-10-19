@@ -1,0 +1,38 @@
+<html>
+<head>
+       <script>
+             function display()
+               {
+                   var user=document.getElementById("user").value;
+                   var mobile=document.getElementById("mobile").value;
+                   var email=document.getElementById("email").value;
+                   if (user.length < 6 )
+                  {
+                           document.write("Invalid Name");
+                        
+                 }
+                  if (mobile.length !=10 )
+                     {
+                       document.write("Invalid Mobile");
+                          
+                     }
+                   if (email.indexOf("@") == -1 || email.indexOf(".") == -1) 
+                      {
+                         document.write("Invalid Email");
+                   
+                       }
+                  else
+                {
+                  document.write("All fields are valid!");
+                }
+
+                }
+        </script>
+</head>
+<body>
+name:<input type="text" id="user"/></td><br></br>
+mobile:<input type="text" id="mobile"/></td><br></br>
+email id:<input type="text" id="email"/></td><br></br>
+<input type="button" value="Signin" onclick="display();">
+</body>
+</html>
